@@ -10,8 +10,14 @@ I was fed up with some ad-bloated and freemium limited Scrum Poker apps, so I us
 ## Features
 - 👥 Hosting multiple individual rooms at the same time (websockets!)
 - 🔗 Join rooms via shared link - you don't have to mess with room codes (mostly)
-- 🪙 Effortless hosting - the current version uses Github Pages & a managed NodeJS instance for websockets service (approx. $3 per month, well worth it at the moment)
-- 🎉 Emoji reactions for no reason
+- 📐 Card and table layout for votes (requested feature)
+- 🪙 Effortless hosting - the current version uses Github Pages & a self-hosted NodeJS instance for websockets service
+- 🎉 Emoji reactions for no reason, also "tada" 🎉 emojis shown when all the estimates align (fun!) 
+- 👞 Hidden kick function (activate it by typing the code `roundhousekick`) - not like unwanted peeps could join your session without room code, but this allows to kick AFK or lazy peeps
+
+## WIP changes
+- [ ] Migrate fully to on-prem
+- [ ] Prepare docker-compose.yml to host the app on prod nicely - meaning it needs build, then running a web server and the websocket
 
 ## (Un)planned improvements / Nice to haves
 - [ ] Add custom emoji reactions / improve existing reaction style & positioning
